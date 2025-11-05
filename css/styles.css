@@ -606,6 +606,168 @@ button:hover,
     transform: translateY(-2px);
 }
 
+/* Trainers Page Styles */
+.trainers-section {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.trainers-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #1e3c72;
+}
+
+.trainers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+}
+
+.trainer-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    padding: 30px;
+}
+
+.trainer-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.trainer-image {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.trainer-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #1e3c72;
+}
+
+.trainer-title {
+    font-size: 1.1rem;
+    color: #ff0000;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.trainer-bio {
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.trainer-specialties h4,
+.trainer-certifications h4 {
+    color: #1e3c72;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.trainer-specialties ul,
+.trainer-certifications ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.trainer-specialties li,
+.trainer-certifications li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+.trainer-specialties li:last-child,
+.trainer-certifications li:last-child {
+    border-bottom: none;
+}
+
+/* Workout Programs Styles */
+.workout-programs {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.workout-programs h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #1e3c72;
+}
+
+.workout-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+}
+
+.workout-program-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    padding: 30px;
+}
+
+.workout-program-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.workout-program-card .workout-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.workout-program-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #1e3c72;
+}
+
+.workout-program-card .workout-description {
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.workout-program-card .workout-details-content {
+    text-align: left;
+}
+
+.workout-program-card .workout-details-content h4 {
+    color: #1e3c72;
+    margin: 20px 0 10px 0;
+    font-size: 1.1rem;
+}
+
+.workout-program-card .workout-details-content ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 15px;
+}
+
+.workout-program-card .workout-details-content li {
+    padding: 5px 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+.workout-program-card .workout-details-content li strong {
+    color: #1e3c72;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
     width: 8px;
